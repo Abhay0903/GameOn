@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GameOn - Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1>GameOn</h1>
+    <button class="btn" onclick="goToLogin()">Login</button>
+  </header>
+
+  <main class="main">
+    <section class="hero">
+      <div>
+        <h2>Book Your Badminton Court</h2>
+        <p>Select a court and choose date and time easily.</p>
+      </div>
+     
+    </section>
+
+    <h3>Available Courts</h3>
+
+    <div class="card">
+      
+      <div>
+        <h4>Court 1</h4>
+        <p>Indoor synthetic court.</p>
+        <button class="btn" onclick="goToSlots('Court 1')">Book Slot</button>
+      </div>
+    </div>
+
+    <div class="card">
+      
+      <div>
+        <h4>Court 2</h4>
+        <p>Indoor wooden court.</p>
+        <button class="btn" onclick="goToSlots('Court 2')">Book Slot</button>
+      </div>
+    </div>
+
+    <div class="card">
+      
+      <div>
+        <h4>Court 3</h4>
+        <p>Outdoor court with lights.</p>
+        <button class="btn" onclick="goToSlots('Court 3')">Book Slot</button>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>Contact us</strong><br>
+      LinkedIn:
+      <a href="https://www.linkedin.com/in/your-linkedin-id" target="_blank">
+        your-linkedin-id
+      </a><br>
+      Instagram:
+      <a href="https://www.instagram.com/your-instagram-id" target="_blank">
+        @your-instagram-id
+      </a>
+    </div>
+    <button class="btn" onclick="goToFeedback()">Feedback</button>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
